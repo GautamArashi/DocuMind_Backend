@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+python-docx
+python-pptx
+openpyxl
+chromadb
+google-genai
+pydantic-settings
+PyJWT
+google-auth
+requests
+pytest
+httpx
